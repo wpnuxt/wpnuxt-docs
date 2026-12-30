@@ -3,7 +3,7 @@
   "private": true,
   "license": "MIT",
   "type": "module",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
@@ -16,18 +16,18 @@
   },
   "dependencies": {
     "@nuxt/eslint": "1.17.0",
-    "@nuxtjs/mcp-toolkit": "^0.24.2",
-    "@shikijs/engine-javascript": "^4.5.0",
-    "docus": "5.15.0",
-    "eslint": "^10.13.0",
+    "@nuxtjs/mcp-toolkit": "^0.24.6",
+    "@shikijs/engine-javascript": "^4.8.3",
+    "docus": "5.15.1",
+    "eslint": "^10.17.0",
     "h3": "^1.15.11",
-    "nuxt": "^4.6.2",
-    "shiki": "^4.5.0",
+    "nuxt": "^4.7.1",
+    "shiki": "^4.8.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@nuxtjs/plausible": "^4.0.0",
+    "@nuxtjs/plausible": "^5.0.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.4.5"
   }
 }

@@ -68,7 +68,7 @@ export default defineNuxtConfig({
     asyncContext: true
   },
 
-  compatibilityDate: '2026-02-16',
+  compatibilityDate: '2026-12-30',
 
   llms: {
     domain: 'https://wpnuxt.com'
