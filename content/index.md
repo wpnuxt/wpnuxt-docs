@@ -29,6 +29,17 @@ Type-safe composables for fetching WordPress content via GraphQL.<br>Render Gute
 
   :::u-button
   ---
+  icon: i-ph-monitor-play-duotone
+  size: xl
+  target: _blank
+  to: https://demo.wpnuxt.com
+  variant: soft
+  ---
+  View demo
+  :::
+
+  :::u-button
+  ---
   color: neutral
   icon: i-ph-github-logo
   size: xl

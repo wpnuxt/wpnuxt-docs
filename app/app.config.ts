@@ -75,14 +75,33 @@ const appConfig: Record<string, unknown> = {
   toc: {
     title: 'Table of Contents',
     wpnuxt: {
-      title: 'WPNuxt',
+      title: '',
       links: [
+        {
+          icon: 'i-ph-monitor-play-duotone',
+          label: 'WPNuxt demo',
+          to: 'https://demo.wpnuxt.com',
+          target: '_blank',
+          class: '-mx-2 px-2 py-1.5 rounded-md font-medium text-primary hover:text-primary bg-primary/10 hover:bg-primary/15',
+          ui: { linkLabelExternalIcon: 'top-1.5 text-primary' }
+        },
         {
           icon: 'i-ph-shooting-star-duotone',
           label: 'Star on GitHub',
           to: 'https://github.com/wpnuxt/wpnuxt',
           target: '_blank'
         },
+        {
+          icon: 'i-ph-hand-heart-duotone',
+          label: 'Become a Sponsor',
+          to: 'https://github.com/sponsors/vernaillen',
+          target: '_blank'
+        }
+      ]
+    },
+    wpnuxtCommunity: {
+      title: 'WPNuxt Community',
+      links: [
         {
           icon: 'i-skill-icons-discord',
           iconClass: 'opacity-80 hover:opacity-100',
@@ -94,12 +113,6 @@ const appConfig: Record<string, unknown> = {
           icon: 'i-ph-x-logo',
           label: 'Follow on X',
           to: 'https://x.com/wpnuxt',
-          target: '_blank'
-        },
-        {
-          icon: 'i-ph-hand-heart-duotone',
-          label: 'Become a Sponsor',
-          to: 'https://github.com/sponsors/vernaillen',
           target: '_blank'
         }
       ]
